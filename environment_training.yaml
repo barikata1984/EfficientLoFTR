@@ -1,9 +1,11 @@
 name: eloftr_training
 channels:
-  - pytorch
+  - conda-forge
   - nvidia
 dependencies:
-  - python=3.8
-  - cudatoolkit=11.3
-  - pytorch=1.12.1
+  - python=3.10
   - pip
+  - pip:
+      - torch --index-url https://download.pytorch.org/whl/cu128
+      - torchvision --index-url https://download.pytorch.org/whl/cu128
+      - torchaudio --index-url https://download.pytorch.org/whl/cu128
